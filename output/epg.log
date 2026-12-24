@@ -600825,3 +600825,920 @@
 [2026-12-23 18:53:37] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml.gz: 745 channels, 68907 programmes
 [2026-12-23 18:53:37] [INFO] Merging 6 EPG source(s)
 [2026-12-23 18:53:41] [INFO] Written merged EPG to output/EPG-streaming.xml.gz: 5152 channels, 226983 programmes
+[2026-12-24 04:16:52] [INFO] Found 16 OTA lineups for country 'United States'
+[2026-12-24 04:16:52] [INFO] [US OTA] Found 16 lineup(s)
+[2026-12-24 04:16:52] [INFO] Starting EPG fetch for 16 lineup(s)
+[2026-12-24 04:16:52] [INFO]   Timespan: 120 hours (5 days)
+[2026-12-24 04:16:52] [INFO]   Parallel: True (workers: 3)
+[2026-12-24 04:17:17] [INFO] [1/16] USA-GU70062-DEFAULT: 58 channels, 7667 events
+[2026-12-24 04:17:18] [INFO] [2/16] USA-KY53429-DEFAULT: 85 channels, 11523 events
+[2026-12-24 04:17:18] [INFO] [3/16] USA-KY16422-DEFAULT: 91 channels, 11872 events
+[2026-12-24 04:17:42] [INFO] [4/16] USA-LA67343-DEFAULT: 83 channels, 11505 events
+[2026-12-24 04:17:43] [INFO] [5/16] USA-NM30405-DEFAULT: 63 channels, 8710 events
+[2026-12-24 04:17:43] [INFO] [6/16] USA-LA57904-DEFAULT: 74 channels, 10703 events
+[2026-12-24 04:18:09] [INFO] [7/16] USA-OTA-33101: 136 channels, 19447 events
+[2026-12-24 04:18:10] [INFO] [8/16] USA-OTA-10001: 164 channels, 25018 events
+[2026-12-24 04:18:10] [INFO] [9/16] USA-OTA-30301: 153 channels, 20969 events
+[2026-12-24 04:18:37] [INFO] [10/16] USA-OTA-60601: 120 channels, 17658 events
+[2026-12-24 04:18:38] [INFO] [11/16] USA-OTA-77001: 168 channels, 22771 events
+[2026-12-24 04:18:39] [INFO] [12/16] USA-OTA-85001: 124 channels, 17050 events
+[2026-12-24 04:19:08] [INFO] [13/16] USA-OTA-98101: 90 channels, 14056 events
+[2026-12-24 04:19:08] [INFO] [14/16] USA-OTA-90210: 201 channels, 25618 events
+[2026-12-24 04:19:09] [INFO] [15/16] USA-OTA-94102: 194 channels, 28479 events
+[2026-12-24 04:19:39] [INFO] [16/16] USA-UT61812-DEFAULT: 103 channels, 13619 events
+[2026-12-24 04:19:39] [INFO] Fetch complete: 16 succeeded, 0 failed
+[2026-12-24 04:19:39] [INFO]   Raw channels collected: 1907
+[2026-12-24 04:19:39] [INFO] Merging duplicate channels across lineups...
+[2026-12-24 04:19:39] [INFO]   Final unique channels: 1680
+[2026-12-24 04:19:39] [INFO]   Total events after deduplication: 237442
+[2026-12-24 04:19:49] [INFO] Writing 237442 valid events to XML
+[2026-12-24 04:19:49] [INFO]   New episodes: 19932
+[2026-12-24 04:19:49] [INFO]   Reruns: 217510
+[2026-12-24 04:19:58] [INFO] EPG successfully written to output/EPG-us-ota.xml.gz
+[2026-12-24 04:20:00] [INFO] [US All Markets] Found 20 lineup(s)
+[2026-12-24 04:20:00] [INFO] Starting EPG fetch for 20 lineup(s)
+[2026-12-24 04:20:00] [INFO]   Timespan: 120 hours (5 days)
+[2026-12-24 04:20:00] [INFO]   Parallel: True (workers: 3)
+[2026-12-24 04:20:01] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:02] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:03] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:04] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:06] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:07] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:08] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:09] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:10] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:11] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:12] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:13] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:14] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:15] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:17] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:18] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:19] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:20] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:21] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:22] [ERROR] [BMU-0000013-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:22] [INFO] [1/20] BMU-0000013-X: 0 channels, 0 events
+[2026-12-24 04:20:23] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:24] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:25] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:26] [INFO] [2/20] ABW-0000103-X: 143 channels, 13767 events
+[2026-12-24 04:20:26] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:27] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:28] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:29] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:29] [INFO] [3/20] BHS-0000029-X: 241 channels, 21596 events
+[2026-12-24 04:20:30] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:31] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:33] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:34] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:35] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:36] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:37] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:38] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:39] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:41] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:42] [ERROR] [BRB-0004494-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:20:43] [WARNING] [BRB-0004494-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:20:43] [WARNING] [CAN-0009968-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:20:43] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:20:45] [WARNING] [BRB-0004494-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:20:45] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:20:45] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:20:47] [WARNING] [BRB-0004494-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:20:47] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:20:48] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:20:53] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:20:53] [WARNING] [BRB-0004494-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:20:54] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:20:54] [WARNING] [CYM-0004493-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:20:55] [WARNING] [BRB-0004494-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:20:56] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:20:57] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:20:58] [WARNING] [BRB-0004494-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:20:58] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:21:02] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:21:02] [INFO] [4/20] BRB-0004494-X: 0 channels, 0 events
+[2026-12-24 04:21:03] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:21:03] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:21:04] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:21:04] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:21:05] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:21:06] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:21:07] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:21:08] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:21:11] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:21:12] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:21:13] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:21:14] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:21:14] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:21:15] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:21:16] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:21:16] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:21:18] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:21:21] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:21:23] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:21:23] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:21:23] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:21:24] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:21:25] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:21:25] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:21:27] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:21:27] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:21:31] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:21:32] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:21:32] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:21:33] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:21:34] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:21:35] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:21:35] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:21:36] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:21:37] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:21:41] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:21:41] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:21:42] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:21:42] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:21:43] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:21:44] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:21:45] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:21:45] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:21:47] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:21:50] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:21:51] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:21:52] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:21:52] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:21:53] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:21:54] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:21:55] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:21:55] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:21:57] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:21:59] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:22:00] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:22:01] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:22:01] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:22:03] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:22:03] [WARNING] [CAN-0009968-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:22:04] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:22:05] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:22:07] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:22:09] [WARNING] [CYM-0004493-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:22:09] [WARNING] [CAN-0009968-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:22:10] [WARNING] [CYM-0004493-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:22:12] [WARNING] [CAN-0009968-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:22:13] [WARNING] [CYM-0004493-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:22:13] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:22:14] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:22:15] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:22:17] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:22:17] [INFO] [5/20] CYM-0004493-X: 109 channels, 7122 events
+[2026-12-24 04:22:17] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:22:19] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:22:20] [WARNING] [CAN-0009968-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:22:21] [WARNING] [CAN-0009968-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:22:22] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:22:23] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:22:23] [WARNING] [CAN-0009968-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:22:25] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:22:27] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:22:27] [INFO] [6/20] CAN-0009968-X: 601 channels, 37715 events
+[2026-12-24 04:22:28] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:22:28] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:22:30] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:22:30] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:22:32] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:22:32] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:22:33] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:22:34] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:22:37] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:22:38] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:22:38] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:22:39] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:22:40] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:22:41] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:22:42] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:22:43] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:22:44] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:22:47] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:22:47] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:22:48] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:22:48] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:22:49] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:22:51] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:22:52] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:22:53] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:22:54] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:22:57] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:22:57] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:22:57] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:22:58] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:22:59] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:23:01] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:23:01] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:23:02] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:23:04] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:23:06] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:23:07] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:23:07] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:23:08] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:23:09] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:23:11] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:23:11] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:23:12] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:23:13] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:23:15] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:23:16] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:23:18] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:23:18] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:23:19] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:23:21] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:23:21] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:23:22] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:23:22] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:23:25] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:23:26] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:23:28] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:23:28] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:23:29] [WARNING] [GRD-0000033-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:23:30] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:23:30] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:23:31] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:23:32] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:23:34] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:23:36] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:23:37] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:23:38] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:23:38] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:23:40] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:23:41] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:23:41] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:23:42] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:23:44] [WARNING] [DOM-0000124-DEFAULT] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:23:46] [WARNING] [GRD-0000033-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:23:47] [WARNING] [JAM-0002285-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:23:48] [WARNING] [GRD-0000033-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:23:48] [WARNING] [JAM-0002285-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:23:49] [WARNING] [DOM-0000124-DEFAULT] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:23:50] [WARNING] [GRD-0000033-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:23:51] [WARNING] [DOM-0000124-DEFAULT] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:23:51] [WARNING] [JAM-0002285-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:23:55] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:56] [INFO] [7/20] DOM-0000124-DEFAULT: 48 channels, 899 events
+[2026-12-24 04:23:56] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:57] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:57] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:58] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:59] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:23:59] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:00] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:00] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:01] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:01] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:02] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:02] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:03] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:03] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:04] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:04] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:05] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:06] [ERROR] [GRD-0000033-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:06] [INFO] [8/20] GRD-0000033-X: 0 channels, 0 events
+[2026-12-24 04:24:06] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:06] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:07] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:07] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:08] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:09] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:10] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:10] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:11] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:11] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:12] [INFO] [9/20] JAM-0002285-X: 245 channels, 15344 events
+[2026-12-24 04:24:12] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:12] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:12] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:13] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:13] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:13] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:14] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:14] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:14] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:15] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:15] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:15] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:16] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:16] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:17] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:17] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:18] [ERROR] [KNA-0000050-DEFAULT] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:18] [INFO] [10/20] KNA-0000050-DEFAULT: 0 channels, 0 events
+[2026-12-24 04:24:18] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:19] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:19] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:20] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:20] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:21] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:21] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:22] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:22] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:23] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:23] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:24] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:25] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:25] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:26] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:26] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:27] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:28] [ERROR] [LCA-0000271-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:28] [INFO] [11/20] LCA-0000271-X: 0 channels, 0 events
+[2026-12-24 04:24:28] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:29] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:30] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:31] [ERROR] [TCA-0003402-X] Bad request (likely invalid headend or postalCode)
+[2026-12-24 04:24:32] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:24:32] [WARNING] [TCA-0003402-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:24:33] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:24:34] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:24:34] [WARNING] [TCA-0003402-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:24:35] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:24:36] [WARNING] [TCA-0003402-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:24:37] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:24:37] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:24:42] [WARNING] [TCA-0003402-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:24:42] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:24:42] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:24:43] [WARNING] [TCA-0003402-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:24:44] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:24:44] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:24:46] [WARNING] [TCA-0003402-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:24:46] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:24:47] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:24:50] [INFO] [12/20] TCA-0003402-X: 0 channels, 0 events
+[2026-12-24 04:24:50] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:24:51] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:24:52] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:24:52] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:24:53] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:24:54] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:24:55] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:24:56] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:24:57] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:25:00] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:25:02] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:25:02] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:25:03] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:25:03] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:25:04] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:25:04] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:25:06] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:25:07] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:25:10] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:25:11] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:25:11] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:25:12] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:25:13] [WARNING] [USA-CT58914-L] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:25:13] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:25:15] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:25:15] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:25:18] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:25:18] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:25:20] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:25:20] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:25:22] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:25:23] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:25:23] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:25:24] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:25:25] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:25:27] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:25:28] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:25:30] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:25:31] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:25:32] [WARNING] [USA-CT62508-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:25:32] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:25:33] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:25:35] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:25:35] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:25:38] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:25:38] [WARNING] [USA-CT62508-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:25:39] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:25:41] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:25:42] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:25:43] [WARNING] [TTO-0004215-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:25:44] [WARNING] [USA-CT58914-L] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:25:45] [WARNING] [USA-CT58914-L] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:25:45] [WARNING] [TTO-0004215-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:25:47] [WARNING] [USA-CT62508-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:25:48] [WARNING] [USA-CT58914-L] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:25:49] [WARNING] [USA-CT62508-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:25:51] [WARNING] [TTO-0004215-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:25:52] [WARNING] [USA-CT62508-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:25:53] [INFO] [13/20] TTO-0004215-X: 171 channels, 11495 events
+[2026-12-24 04:26:13] [INFO] [14/20] USA-CT58914-L: 475 channels, 36354 events
+[2026-12-24 04:26:25] [INFO] [15/20] USA-CT62508-X: 526 channels, 42086 events
+[2026-12-24 04:26:36] [INFO] [16/20] USA-DISH501-X: 555 channels, 71438 events
+[2026-12-24 04:26:58] [INFO] [17/20] USA-DITV501-X: 629 channels, 80421 events
+[2026-12-24 04:27:09] [INFO] [18/20] USA-DITV567-X: 602 channels, 76903 events
+[2026-12-24 04:27:14] [WARNING] [USA-IL56991-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:27:14] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:27:16] [WARNING] [USA-IL56991-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:27:16] [WARNING] [USA-NJ29458-L] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:27:18] [WARNING] [USA-IL56991-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:27:18] [WARNING] [USA-NJ29458-L] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:27:23] [WARNING] [USA-IL56991-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:27:23] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:27:25] [WARNING] [USA-NJ29458-L] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:27:25] [WARNING] [USA-IL56991-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:27:28] [WARNING] [USA-NJ29458-L] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:27:28] [WARNING] [USA-IL56991-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:27:33] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:27:34] [WARNING] [USA-IL56991-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:27:35] [WARNING] [USA-NJ29458-L] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:27:35] [WARNING] [USA-IL56991-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:27:37] [WARNING] [USA-NJ29458-L] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:27:37] [WARNING] [USA-IL56991-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:27:42] [INFO] [19/20] USA-IL56991-X: 610 channels, 59615 events
+[2026-12-24 04:27:42] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:27:44] [WARNING] [USA-NJ29458-L] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:27:46] [WARNING] [USA-NJ29458-L] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:27:51] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:27:53] [WARNING] [USA-NJ29458-L] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:27:56] [WARNING] [USA-NJ29458-L] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:28:02] [WARNING] [USA-NJ29458-L] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:28:22] [INFO] [20/20] USA-NJ29458-L: 486 channels, 46995 events
+[2026-12-24 04:28:22] [INFO] Fetch complete: 20 succeeded, 0 failed
+[2026-12-24 04:28:22] [INFO]   Raw channels collected: 5441
+[2026-12-24 04:28:22] [INFO] Merging duplicate channels across lineups...
+[2026-12-24 04:28:23] [INFO]   Final unique channels: 2342
+[2026-12-24 04:28:23] [INFO]   Total events after deduplication: 224272
+[2026-12-24 04:28:33] [INFO] Writing 224272 valid events to XML
+[2026-12-24 04:28:33] [INFO]   New episodes: 20306
+[2026-12-24 04:28:33] [INFO]   Reruns: 203966
+[2026-12-24 04:28:41] [INFO] EPG successfully written to output/EPG-us-all-markets.xml.gz
+[2026-12-24 04:28:41] [INFO] [California Cable] Found 10 lineup(s)
+[2026-12-24 04:28:41] [INFO] Starting EPG fetch for 10 lineup(s)
+[2026-12-24 04:28:41] [INFO]   Timespan: 120 hours (5 days)
+[2026-12-24 04:28:41] [INFO]   Parallel: True (workers: 3)
+[2026-12-24 04:29:14] [INFO] [1/10] USA-CA02268-X: 322 channels, 40962 events
+[2026-12-24 04:29:15] [INFO] [2/10] USA-CA04423-X: 318 channels, 39661 events
+[2026-12-24 04:29:21] [INFO] [3/10] USA-CA04523-X: 626 channels, 73741 events
+[2026-12-24 04:29:55] [INFO] [4/10] USA-CA04577-X: 517 channels, 61450 events
+[2026-12-24 04:29:56] [INFO] [5/10] USA-CA04563-X: 504 channels, 61553 events
+[2026-12-24 04:30:07] [INFO] [6/10] USA-CA04818-X: 588 channels, 66533 events
+[2026-12-24 04:30:34] [INFO] [7/10] USA-CA04863-X: 384 channels, 47782 events
+[2026-12-24 04:30:44] [INFO] [8/10] USA-CA04931-X: 537 channels, 68248 events
+[2026-12-24 04:30:53] [INFO] [9/10] USA-CA55363-X: 603 channels, 70311 events
+[2026-12-24 04:31:16] [INFO] [10/10] USA-CA57315-L: 504 channels, 61881 events
+[2026-12-24 04:31:16] [INFO] Fetch complete: 10 succeeded, 0 failed
+[2026-12-24 04:31:16] [INFO]   Raw channels collected: 4903
+[2026-12-24 04:31:16] [INFO] Merging duplicate channels across lineups...
+[2026-12-24 04:31:17] [INFO]   Final unique channels: 1453
+[2026-12-24 04:31:17] [INFO]   Total events after deduplication: 169778
+[2026-12-24 04:31:27] [INFO] Writing 169778 valid events to XML
+[2026-12-24 04:31:27] [INFO]   New episodes: 14571
+[2026-12-24 04:31:27] [INFO]   Reruns: 155207
+[2026-12-24 04:31:33] [INFO] EPG successfully written to output/EPG-california.xml.gz
+[2026-12-24 04:31:34] [INFO] [Canada Cable] Found 10 lineup(s)
+[2026-12-24 04:31:34] [INFO] Starting EPG fetch for 10 lineup(s)
+[2026-12-24 04:31:34] [INFO]   Timespan: 120 hours (5 days)
+[2026-12-24 04:31:34] [INFO]   Parallel: True (workers: 3)
+[2026-12-24 04:32:05] [INFO] [1/10] CAN-0001010-X: 247 channels, 29407 events
+[2026-12-24 04:32:11] [INFO] [2/10] CAN-0000080-X: 392 channels, 48211 events
+[2026-12-24 04:32:24] [INFO] [3/10] CAN-0000810-X: 607 channels, 83084 events
+[2026-12-24 04:32:38] [INFO] [4/10] CAN-0001811-X: 241 channels, 37086 events
+[2026-12-24 04:32:48] [INFO] [5/10] CAN-0001900-X: 248 channels, 36015 events
+[2026-12-24 04:33:07] [INFO] [6/10] CAN-0001994-X: 484 channels, 63879 events
+[2026-12-24 04:33:11] [INFO] [7/10] CAN-0002090-X: 245 channels, 29097 events
+[2026-12-24 04:33:22] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:33:22] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:33:23] [INFO] [8/10] CAN-0002150-X: 249 channels, 29636 events
+[2026-12-24 04:33:23] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:33:24] [WARNING] [CAN-0002988-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:33:26] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:33:27] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:33:32] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:33:32] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:33:33] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:33:34] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:33:36] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:33:36] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:33:42] [WARNING] [CAN-0003130-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:33:42] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:33:44] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:33:44] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:33:47] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:33:47] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:33:52] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:33:52] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:33:53] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:33:54] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:33:55] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:33:57] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:34:01] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:34:02] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:34:03] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:34:04] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:34:06] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:34:06] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:34:12] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:34:12] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:34:14] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:34:14] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:34:16] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:34:17] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:34:22] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:34:22] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:34:23] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:34:23] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:34:26] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:34:26] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:34:31] [WARNING] [CAN-0002988-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:34:32] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:34:32] [WARNING] [CAN-0002988-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:34:34] [WARNING] [CAN-0003130-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:34:35] [WARNING] [CAN-0002988-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:34:36] [WARNING] [CAN-0003130-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:34:41] [WARNING] [CAN-0002988-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:34:42] [WARNING] [CAN-0003130-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:34:52] [INFO] [9/10] CAN-0002988-X: 486 channels, 39531 events
+[2026-12-24 04:34:56] [INFO] [10/10] CAN-0003130-X: 404 channels, 30981 events
+[2026-12-24 04:34:56] [INFO] Fetch complete: 10 succeeded, 0 failed
+[2026-12-24 04:34:56] [INFO]   Raw channels collected: 3603
+[2026-12-24 04:34:56] [INFO] Merging duplicate channels across lineups...
+[2026-12-24 04:34:57] [INFO]   Final unique channels: 1145
+[2026-12-24 04:34:57] [INFO]   Total events after deduplication: 144566
+[2026-12-24 04:35:04] [INFO] Writing 144566 valid events to XML
+[2026-12-24 04:35:04] [INFO]   New episodes: 17377
+[2026-12-24 04:35:04] [INFO]   Reruns: 127189
+[2026-12-24 04:35:09] [INFO] EPG successfully written to output/EPG-canada.xml.gz
+[2026-12-24 04:35:10] [INFO] [Latin America] Found 20 lineup(s)
+[2026-12-24 04:35:10] [INFO] Starting EPG fetch for 20 lineup(s)
+[2026-12-24 04:35:10] [INFO]   Timespan: 120 hours (5 days)
+[2026-12-24 04:35:10] [INFO]   Parallel: True (workers: 3)
+[2026-12-24 04:35:36] [INFO] [1/20] ARG-0003089-X: 120 channels, 16308 events
+[2026-12-24 04:35:38] [INFO] [2/20] ARG-0004599-X: 171 channels, 21824 events
+[2026-12-24 04:35:49] [INFO] [3/20] CAN-0005632-X: 553 channels, 74083 events
+[2026-12-24 04:36:01] [INFO] [4/20] CHL-0000627-DEFAULT: 53 channels, 5482 events
+[2026-12-24 04:36:05] [INFO] [5/20] CHL-0000635-X: 140 channels, 16817 events
+[2026-12-24 04:36:16] [INFO] [6/20] CHL-0000650-X: 135 channels, 15031 events
+[2026-12-24 04:36:22] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:36:22] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:36:23] [WARNING] [CHL-0003043-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:36:23] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:36:24] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:36:25] [WARNING] [CHL-0003043-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:36:26] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:36:27] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:36:28] [WARNING] [CHL-0003043-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:36:32] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:36:32] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:36:34] [WARNING] [CHL-0003043-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:36:34] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:36:34] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:36:35] [WARNING] [CHL-0003043-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:36:36] [WARNING] [CHL-0003453-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:36:37] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:36:38] [WARNING] [CHL-0003043-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:36:42] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:36:43] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:36:43] [WARNING] [CHL-0003043-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:36:44] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:36:44] [WARNING] [CHL-0003043-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:36:45] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:36:46] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:36:47] [WARNING] [CHL-0003043-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:36:47] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:36:52] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:36:52] [WARNING] [CHL-0003043-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:36:53] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:36:53] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:36:54] [WARNING] [CHL-0003043-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:36:55] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:36:56] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:36:57] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:36:57] [WARNING] [CHL-0003043-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:37:01] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:37:02] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:37:02] [WARNING] [CHL-0003043-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:37:03] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:37:03] [WARNING] [CHL-0003464-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:37:04] [WARNING] [CHL-0003043-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:37:05] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:37:06] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:37:07] [WARNING] [CHL-0003043-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:37:11] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:37:12] [INFO] [7/20] CHL-0003043-X: 214 channels, 18016 events
+[2026-12-24 04:37:12] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:37:12] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:37:13] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:37:14] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:37:14] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:37:15] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:37:16] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:37:17] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:37:21] [WARNING] [CHL-0003453-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:37:21] [WARNING] [CHL-0003464-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:37:22] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:37:23] [WARNING] [CHL-0003453-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:37:23] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:37:24] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:37:25] [WARNING] [CHL-0003453-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:37:26] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:37:26] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:37:30] [INFO] [8/20] CHL-0003453-X: 67 channels, 6172 events
+[2026-12-24 04:37:31] [WARNING] [CHL-0003522-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:37:32] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:37:32] [WARNING] [CHL-0003522-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:37:32] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:37:33] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:37:33] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.5s (status 429)
+[2026-12-24 04:37:34] [WARNING] [CHL-0003522-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:37:35] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:37:36] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:37:39] [WARNING] [CHL-0003522-X] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:37:41] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:37:41] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:37:41] [WARNING] [CHL-0003522-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:37:43] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:37:43] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:37:44] [WARNING] [CHL-0003522-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:37:45] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:37:45] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:37:50] [WARNING] [CHL-0003522-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:37:51] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:37:51] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:37:52] [WARNING] [CHL-0003522-X] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:37:52] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:37:52] [WARNING] [CHL-0003464-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:37:54] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:37:54] [WARNING] [CHL-0003522-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:37:55] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:38:00] [WARNING] [CHL-0003522-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:38:00] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:38:00] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:38:01] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:38:01] [WARNING] [CHL-0003522-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:38:02] [WARNING] [CHL-0003464-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:38:03] [WARNING] [CHL-0003493-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:38:04] [WARNING] [CHL-0003522-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:38:05] [WARNING] [CHL-0003464-X] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:38:09] [WARNING] [CHL-0003493-X] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:38:09] [WARNING] [CHL-0003522-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:38:10] [WARNING] [CHL-0003493-X] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:38:11] [WARNING] [CHL-0003464-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:38:11] [WARNING] [CHL-0003522-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:38:17] [INFO] [9/20] CHL-0003464-X: 140 channels, 7786 events
+[2026-12-24 04:38:36] [INFO] [10/20] CHL-0003493-X: 183 channels, 15823 events
+[2026-12-24 04:38:36] [INFO] [11/20] CHL-0003522-X: 148 channels, 14937 events
+[2026-12-24 04:38:43] [WARNING] [CHL-0003530-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:38:43] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:38:44] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:38:44] [WARNING] [CHL-0003530-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:38:44] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:38:46] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:38:47] [WARNING] [CHL-0003530-X] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:38:47] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:38:48] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:38:53] [WARNING] [CHL-0003530-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:38:53] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:38:54] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:38:54] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:38:54] [WARNING] [CHL-0003530-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:38:55] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:38:56] [WARNING] [CHL-0003530-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:38:57] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:38:58] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:39:02] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:39:02] [WARNING] [CHL-0003530-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:39:04] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:39:04] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:39:04] [WARNING] [CHL-0003530-X] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:39:05] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:39:06] [WARNING] [CHL-0003530-X] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:39:07] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:39:08] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:39:11] [INFO] [12/20] CHL-0003530-X: 148 channels, 15900 events
+[2026-12-24 04:39:12] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:39:13] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:39:13] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:39:14] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:39:14] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:39:15] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:39:15] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:39:17] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:39:18] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:39:21] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:39:23] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:39:23] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:39:23] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:39:24] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:39:25] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:39:25] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:39:27] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:39:28] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.5s (status 429)
+[2026-12-24 04:39:31] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:39:32] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:39:33] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:39:33] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:39:35] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:39:35] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:39:35] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:39:37] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:39:37] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:39:40] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:39:42] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:39:43] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:39:43] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:39:44] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:39:45] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:39:45] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:39:47] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:39:47] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:39:51] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:39:52] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:39:52] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:39:53] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:39:54] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:39:54] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:39:55] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:39:56] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:39:57] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:40:00] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:40:01] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:40:02] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:40:03] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:40:03] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:40:04] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:40:04] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:40:06] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:40:07] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:40:10] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:40:11] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:40:11] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:40:13] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:40:13] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:40:14] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:40:14] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:40:16] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:40:17] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:40:19] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.0s (status 429)
+[2026-12-24 04:40:21] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:40:22] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:40:22] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:40:23] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:40:24] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:40:24] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:40:26] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:40:26] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:40:28] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:40:30] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:40:31] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:40:31] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:40:32] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:40:33] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:40:33] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:40:35] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:40:36] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:40:38] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:40:40] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:40:41] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:40:41] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:40:42] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:40:42] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:40:43] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:40:45] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.9s (status 429)
+[2026-12-24 04:40:45] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 5.0s (status 429)
+[2026-12-24 04:40:48] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:40:50] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.1s (status 429)
+[2026-12-24 04:40:51] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:40:51] [WARNING] [CHL-0003536-DEFAULT] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:40:52] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:40:52] [WARNING] [CHL-0003536-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:40:52] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:40:55] [WARNING] [CHL-0003536-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:40:55] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.3s (status 429)
+[2026-12-24 04:40:57] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:40:59] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:41:00] [INFO] [13/20] CHL-0003536-DEFAULT: 58 channels, 1718 events
+[2026-12-24 04:41:00] [WARNING] [CHL-0003539-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:41:01] [WARNING] [CHL-0003537-DEFAULT] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:41:02] [WARNING] [CHL-0003539-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:41:02] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:41:03] [WARNING] [CHL-0003537-DEFAULT] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:41:05] [WARNING] [CHL-0003539-X] Retry 3/3 in 4.6s (status 429)
+[2026-12-24 04:41:05] [WARNING] [CHL-0003537-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:41:07] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.9s (status 429)
+[2026-12-24 04:41:09] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.8s (status 429)
+[2026-12-24 04:41:09] [INFO] [14/20] CHL-0003537-DEFAULT: 47 channels, 1180 events
+[2026-12-24 04:41:10] [WARNING] [CHL-0003540-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:41:10] [WARNING] [CHL-0003539-X] Retry 1/3 in 1.3s (status 429)
+[2026-12-24 04:41:11] [WARNING] [CHL-0003540-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:41:12] [WARNING] [CHL-0003539-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:41:12] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:41:14] [WARNING] [CHL-0003540-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:41:14] [WARNING] [CHL-0003539-X] Retry 3/3 in 4.8s (status 429)
+[2026-12-24 04:41:17] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:41:19] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.7s (status 429)
+[2026-12-24 04:41:19] [WARNING] [CHL-0003540-X] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:41:20] [WARNING] [CHL-0003539-X] Retry 1/3 in 1.8s (status 429)
+[2026-12-24 04:41:20] [WARNING] [CHL-0003540-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:41:22] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:41:22] [WARNING] [CHL-0003539-X] Retry 2/3 in 2.6s (status 429)
+[2026-12-24 04:41:23] [WARNING] [CHL-0003540-X] Retry 3/3 in 4.1s (status 429)
+[2026-12-24 04:41:24] [WARNING] [CHL-0003539-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:41:27] [WARNING] [CHL-0003538-DEFAULT] Retry 1/3 in 1.4s (status 429)
+[2026-12-24 04:41:29] [WARNING] [CHL-0003540-X] Retry 1/3 in 1.2s (status 429)
+[2026-12-24 04:41:29] [WARNING] [CHL-0003538-DEFAULT] Retry 2/3 in 2.4s (status 429)
+[2026-12-24 04:41:30] [WARNING] [CHL-0003539-X] Retry 1/3 in 2.0s (status 429)
+[2026-12-24 04:41:30] [WARNING] [CHL-0003540-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:41:31] [WARNING] [CHL-0003538-DEFAULT] Retry 3/3 in 4.2s (status 429)
+[2026-12-24 04:41:32] [WARNING] [CHL-0003539-X] Retry 2/3 in 3.0s (status 429)
+[2026-12-24 04:41:42] [INFO] [15/20] CHL-0003538-DEFAULT: 50 channels, 1686 events
+[2026-12-24 04:41:58] [INFO] [16/20] CHL-0003540-X: 128 channels, 13510 events
+[2026-12-24 04:41:59] [INFO] [17/20] CHL-0003539-X: 223 channels, 21500 events
+[2026-12-24 04:42:11] [INFO] [18/20] CHL-0003541-X: 156 channels, 18981 events
+[2026-12-24 04:42:23] [WARNING] [CHL-0004470-X] Retry 1/3 in 1.1s (status 429)
+[2026-12-24 04:42:24] [WARNING] [CHL-0004477-X] Retry 1/3 in 1.5s (status 429)
+[2026-12-24 04:42:25] [WARNING] [CHL-0004470-X] Retry 2/3 in 2.9s (status 429)
+[2026-12-24 04:42:25] [WARNING] [CHL-0004477-X] Retry 2/3 in 2.2s (status 429)
+[2026-12-24 04:42:27] [WARNING] [CHL-0004477-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:42:28] [WARNING] [CHL-0004470-X] Retry 3/3 in 4.7s (status 429)
+[2026-12-24 04:42:33] [WARNING] [CHL-0004477-X] Retry 1/3 in 1.7s (status 429)
+[2026-12-24 04:42:33] [WARNING] [CHL-0004470-X] Retry 1/3 in 1.6s (status 429)
+[2026-12-24 04:42:35] [WARNING] [CHL-0004477-X] Retry 2/3 in 2.3s (status 429)
+[2026-12-24 04:42:35] [WARNING] [CHL-0004470-X] Retry 2/3 in 2.0s (status 429)
+[2026-12-24 04:42:37] [WARNING] [CHL-0004477-X] Retry 3/3 in 4.4s (status 429)
+[2026-12-24 04:42:37] [WARNING] [CHL-0004470-X] Retry 3/3 in 4.0s (status 429)
+[2026-12-24 04:42:41] [INFO] [19/20] CHL-0004470-X: 90 channels, 10129 events
+[2026-12-24 04:42:41] [INFO] [20/20] CHL-0004477-X: 75 channels, 9697 events
+[2026-12-24 04:42:41] [INFO] Fetch complete: 20 succeeded, 0 failed
+[2026-12-24 04:42:41] [INFO]   Raw channels collected: 2899
+[2026-12-24 04:42:41] [INFO] Merging duplicate channels across lineups...
+[2026-12-24 04:42:42] [INFO]   Final unique channels: 1170
+[2026-12-24 04:42:42] [INFO]   Total events after deduplication: 134814
+[2026-12-24 04:42:47] [INFO] Writing 134814 valid events to XML
+[2026-12-24 04:42:47] [INFO]   New episodes: 8653
+[2026-12-24 04:42:47] [INFO]   Reruns: 126161
+[2026-12-24 04:42:52] [INFO] EPG successfully written to output/EPG-latam.xml.gz
+[2026-12-24 04:42:52] [INFO] [Europe] External source mode: globetvapp
+[2026-12-24 04:42:52] [INFO] Fetching 16 external EPG source(s)
+[2026-12-24 04:42:52] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml, retrying in 1s
+[2026-12-24 04:42:53] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml, retrying in 2s
+[2026-12-24 04:42:55] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml
+[2026-12-24 04:42:55] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml, retrying in 1s
+[2026-12-24 04:42:56] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml, retrying in 2s
+[2026-12-24 04:42:58] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml
+[2026-12-24 04:42:58] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml, retrying in 1s
+[2026-12-24 04:43:00] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml, retrying in 2s
+[2026-12-24 04:43:02] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml
+[2026-12-24 04:43:02] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml, retrying in 1s
+[2026-12-24 04:43:03] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml, retrying in 2s
+[2026-12-24 04:43:05] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml
+[2026-12-24 04:43:05] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml, retrying in 1s
+[2026-12-24 04:43:06] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml, retrying in 2s
+[2026-12-24 04:43:08] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml
+[2026-12-24 04:43:08] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml, retrying in 1s
+[2026-12-24 04:43:09] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml, retrying in 2s
+[2026-12-24 04:43:11] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml
+[2026-12-24 04:43:11] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml, retrying in 1s
+[2026-12-24 04:43:12] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml, retrying in 2s
+[2026-12-24 04:43:14] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml
+[2026-12-24 04:43:14] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml, retrying in 1s
+[2026-12-24 04:43:15] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml, retrying in 2s
+[2026-12-24 04:43:17] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml
+[2026-12-24 04:43:17] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml, retrying in 1s
+[2026-12-24 04:43:18] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml, retrying in 2s
+[2026-12-24 04:43:20] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml
+[2026-12-24 04:43:20] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml, retrying in 1s
+[2026-12-24 04:43:21] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml, retrying in 2s
+[2026-12-24 04:43:23] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml
+[2026-12-24 04:43:23] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml, retrying in 1s
+[2026-12-24 04:43:24] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml, retrying in 2s
+[2026-12-24 04:43:26] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml
+[2026-12-24 04:43:26] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml, retrying in 1s
+[2026-12-24 04:43:27] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml, retrying in 2s
+[2026-12-24 04:43:29] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Norway/norway1.xml
+[2026-12-24 04:43:30] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml, retrying in 1s
+[2026-12-24 04:43:31] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml, retrying in 2s
+[2026-12-24 04:43:33] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml
+[2026-12-24 04:43:33] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml, retrying in 1s
+[2026-12-24 04:43:34] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml, retrying in 2s
+[2026-12-24 04:43:36] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml
+[2026-12-24 04:43:36] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml, retrying in 1s
+[2026-12-24 04:43:37] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml, retrying in 2s
+[2026-12-24 04:43:39] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Ireland/ireland1.xml
+[2026-12-24 04:43:39] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml, retrying in 1s
+[2026-12-24 04:43:40] [WARNING] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml, retrying in 2s
+[2026-12-24 04:43:42] [ERROR] Failed to fetch https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml
+[2026-12-24 04:43:42] [INFO] [Streaming Services] External source mode: mjh
+[2026-12-24 04:43:42] [INFO] Fetching 7 external EPG source(s)
+[2026-12-24 04:43:42] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml.gz: 466 channels, 9607 programmes
+[2026-12-24 04:43:42] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/gb.xml.gz: 183 channels, 4307 programmes
+[2026-12-24 04:43:42] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/us.xml.gz: 593 channels, 4962 programmes
+[2026-12-24 04:43:43] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/gb.xml.gz: 284 channels, 2512 programmes
+[2026-12-24 04:43:43] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/all.xml.gz: 2881 channels, 69249 programmes
+[2026-12-24 04:43:43] [WARNING] Failed to fetch https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz, retrying in 1s
+[2026-12-24 04:43:45] [WARNING] Failed to fetch https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz, retrying in 2s
+[2026-12-24 04:43:47] [ERROR] Failed to fetch https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz after 3 attempts: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Stirr/all.xml.gz
+[2026-12-24 04:43:48] [INFO] Downloaded https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Roku/all.xml.gz: 749 channels, 69357 programmes
+[2026-12-24 04:43:48] [INFO] Merging 6 EPG source(s)
+[2026-12-24 04:43:53] [INFO] Written merged EPG to output/EPG-streaming.xml.gz: 5156 channels, 159994 programmes
